@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+    - assets/
+
+website:
+  title: "Tuhin Bagi"
+  site-url: "https://tuhinbagi.github.io"
+  description: "PhD Candidate, Mechanical Engineering, University of Michigan. Critical minerals, supply chains, and the EV transition."
+  favicon: assets/img/favicon.png
+  open-graph: true
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: engagement.qmd
+        text: Impact & Engagement
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: envelope
+        href: "mailto:UNIQNAME@umich.edu"                         # PLACEHOLDER
+        aria-label: Email
+      - icon: mortarboard
+        href: "https://scholar.google.com/citations?user=XXXX"    # PLACEHOLDER
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/XXXX"                  # PLACEHOLDER
+        aria-label: LinkedIn
+      - icon: github
+        href: "https://github.com/tuhinbagi"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Tuhin Bagi"
+    right: "Built with [Quarto](https://quarto.org) · Last updated: November 2026"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

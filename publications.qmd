@@ -1,0 +1,30 @@
+---
+title: "Publications"
+---
+
+[Google Scholar](https://scholar.google.com/citations?user=XXXX){.btn .btn-outline-primary .btn-sm} [ORCID](https://orcid.org/0000-0000-0000-0000){.btn .btn-outline-primary .btn-sm}
+
+<!--
+HOW TO EDIT
+- Keep entries newest first. Wrap your own name in [Tuhin Bagi]{.me} to bold it.
+- Links: replace the # in [PDF](#), [DOI](#), [Code](#). Put PDFs in files/papers/.
+- Delete any link you don't have.
+-->
+
+## Journal Articles
+
+1. [Tuhin Bagi]{.me}, Coauthor A, Syal S. (2026). "PLACEHOLDER Paper Title." *Journal Name*, vol(issue), pages.
+   [PDF](#) · [DOI](#) · [Code](#)
+
+2. Coauthor A, [Tuhin Bagi]{.me}, Syal S. (2025). "PLACEHOLDER Paper Title." *Journal Name*.
+   [PDF](#) · [DOI](#)
+
+## Conference Papers
+
+1. [Tuhin Bagi]{.me}, Syal S. (2026). "PLACEHOLDER Paper Title." *Proceedings of ASME IDETC/CIE 2026*.
+   [PDF](#) · [DOI](#)
+
+## Under Review & Working Papers
+
+1. [Tuhin Bagi]{.me}, et al. "PLACEHOLDER Title." *Under review at Journal Name*.
+2. [Tuhin Bagi]{.me}, et al. "PLACEHOLDER Title." *Working paper*.

@@ -1,0 +1,46 @@
+---
+title: "Tuhin Bagi"
+subtitle: "PhD Candidate · Mechanical Engineering · University of Michigan"
+image: assets/img/headshot.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: file-earmark-person
+      text: CV
+      href: files/cv.pdf
+    - icon: briefcase
+      text: Résumé
+      href: files/resume.pdf
+    - icon: mortarboard
+      text: Scholar
+      href: "https://scholar.google.com/citations?user=XXXX"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/XXXX"
+    - icon: github
+      text: GitHub
+      href: "https://github.com/tuhinbagi"
+    - icon: envelope
+      text: Email
+      href: "mailto:UNIQNAME@umich.edu"
+---
+
+::: {.lead-text}
+I build sociotechnical systems models of **critical mineral supply chains** and the **electric vehicle transition**. My work combines geospatial machine learning, systems modeling, and equity analysis to understand where the minerals for the energy transition will come from, who bears the costs, and how fast the transition can happen.
+:::
+
+I am advised by [Prof. Sita Syal](https://LINK-TO-ADVISOR) at [EMberLab](https://LINK-TO-LAB). Outside the lab, I'm an Investment Associate and incoming Technical Lead at [Michigan Climate Ventures](https://LINK-TO-MCV) and a member of the [RFF Critical Minerals Lab](https://LINK-TO-RFF) cohort.
+
+<!-- Uncomment when you are on the market:
+::: {.job-market}
+**I am on the academic and industry job market for 2027.** [CV](files/cv.pdf) · [Résumé](files/resume.pdf)
+:::
+-->
+
+### News
+
+- **Nov 2026**: PLACEHOLDER news item (e.g., paper accepted / talk given).
+- **Oct 2026**: PLACEHOLDER news item.
+- **Aug 2026**: PLACEHOLDER news item.

@@ -1,0 +1,67 @@
+/*-- scss:defaults --*/
+// Michigan blue + maize. Change these two to re-theme the whole site.
+$primary:   #00274C;
+$secondary: #FFCB05;
+$link-color: #1F5FA8;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+$navbar-bg: #00274C;
+$navbar-fg: #ffffff;
+$navbar-hl: #FFCB05;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body { line-height: 1.65; }
+h1, h2, h3 { font-weight: 700; color: $primary; }
+h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $secondary; }
+
+.lead-text { font-size: 1.15rem; }
+
+.job-market {
+  background: #FFF6D6; border-left: 4px solid $secondary;
+  padding: .7rem 1rem; border-radius: 4px; margin: 1rem 0;
+}
+
+/* Highlight cards (Impact & Engagement + Research) */
+.card-grid {
+  display: grid; gap: 1.2rem; margin: 1.5rem 0 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.hl-card {
+  border: 1px solid #e3e6ea; border-radius: 10px; overflow: hidden;
+  background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.05);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.hl-card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.08); }
+.hl-card img { width: 100%; height: 150px; object-fit: cover; display: block; margin: 0; }
+.hl-card .body { padding: .9rem 1rem 1.1rem; }
+.hl-card .tag {
+  display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .04em;
+  text-transform: uppercase; color: $primary; background: #E6EDF5;
+  padding: .1rem .5rem; border-radius: 999px; margin-bottom: .4rem;
+}
+.hl-card h4 { font-size: 1.05rem; margin: .2rem 0 .4rem; color: $primary; }
+.hl-card p { font-size: .92rem; margin: 0; }
+
+/* Research themes */
+.theme {
+  display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem;
+  align-items: start; margin: 1.5rem 0 2.5rem;
+}
+.theme img { width: 100%; border-radius: 8px; border: 1px solid #e3e6ea; }
+@media (max-width: 768px) { .theme { grid-template-columns: 1fr; } }
+
+/* Talk-type pills */
+.pill {
+  font-size: .7rem; font-weight: 600; padding: .05rem .45rem; border-radius: 999px;
+  margin-right: .35rem; vertical-align: middle; text-transform: uppercase;
+}
+.pill.invited    { background: #00274C; color: #fff; }
+.pill.conference { background: #1F5FA8; color: #fff; }
+.pill.poster     { background: #E6EDF5; color: #00274C; }
+.pill.industry   { background: #FFCB05; color: #00274C; }
+
+.btn-row a.btn { margin: .25rem .4rem .25rem 0; }
+
+/* Bold your name in publications */
+.me { font-weight: 700; }

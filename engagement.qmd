@@ -1,0 +1,80 @@
+---
+title: "Impact & Engagement"
+---
+
+My work connects research to decisions in industry, policy, and the classroom.
+
+<!-- HIGHLIGHT CARDS: keep 3. Swap images in assets/engagement/. -->
+
+::: {.card-grid}
+
+::: {.hl-card}
+![](assets/engagement/highlight1.png){fig-alt="Michigan Climate Ventures"}
+
+::: {.body}
+[Industry & Venture]{.tag}
+
+#### Michigan Climate Ventures
+
+PLACEHOLDER: one outcome-first sentence (e.g., led technical diligence on N climate-tech deals; built LCA models used in investment decisions).
+:::
+:::
+
+::: {.hl-card}
+![](assets/engagement/highlight2.png){fig-alt="RFF Critical Minerals Lab"}
+
+::: {.body}
+[Policy]{.tag}
+
+#### RFF Critical Minerals Lab
+
+Community & Stakeholder Perspectives subgroup, studying the EU Critical Raw Materials Act through Strategic Project sites inside and outside the EU.
+:::
+:::
+
+::: {.hl-card}
+![](assets/engagement/highlight3.png){fig-alt="Invited talk"}
+
+::: {.body}
+[Talk]{.tag}
+
+#### PLACEHOLDER: Your Strongest Talk
+
+PLACEHOLDER: venue, audience, and why it mattered.
+:::
+:::
+
+:::
+
+## Policy
+
+- **Resources for the Future (RFF) Critical Minerals Lab**, Cohort Member (2026–present). Community & Stakeholder Perspectives subgroup; group project analyzing the EU Critical Raw Materials Act from a communities lens, grounded in specific Strategic Project sites.
+- PLACEHOLDER: policy brief / stakeholder workshop / agency comment.
+
+## Industry & Venture
+
+- **Michigan Climate Ventures**: Technical Lead (incoming); Investment Associate.
+  PLACEHOLDER: 1–2 outcome-first bullets (deals diligenced, LCAs built, sectors covered).
+- **PLACEHOLDER Company**, Internship Title (Summer YEAR). PLACEHOLDER outcome.
+
+## Talks & Presentations
+
+<!-- Tags: invited | conference | poster | industry -->
+
+- [Invited]{.pill .invited} "PLACEHOLDER Talk Title." Host / Venue, City. Month YEAR.
+- [Conference]{.pill .conference} "PLACEHOLDER Talk Title." ASME IDETC/CIE, City. Aug 2026.
+- [Poster]{.pill .poster} "PLACEHOLDER Poster Title." Venue. Month YEAR.
+- [Industry]{.pill .industry} "PLACEHOLDER Talk Title." Organization. Month YEAR.
+
+## Teaching & Mentoring
+
+*PLACEHOLDER: one-line teaching philosophy (e.g., "I teach engineering as decision-making under real-world constraints.").*
+
+**Teaching**
+
+- Graduate Student Instructor, **ME XXX: Course Name**, University of Michigan (Term YEAR)
+- Guest Lecture, "PLACEHOLDER Topic," **Course**, (Term YEAR)
+
+**Mentoring**
+
+- PLACEHOLDER Student Name (Undergraduate, YEAR–YEAR): project → outcome (e.g., now at X / co-authored paper)
