@@ -2,29 +2,20 @@
 title: "Publications"
 ---
 
-[Google Scholar](https://scholar.google.com/citations?user=XXXX){.btn .btn-outline-primary .btn-sm} [ORCID](https://orcid.org/0000-0000-0000-0000){.btn .btn-outline-primary .btn-sm}
+[Google Scholar](https://scholar.google.com/citations?user=XXXX){.btn .btn-outline-primary .btn-sm}
 
 <!--
 HOW TO EDIT
 - Keep entries newest first. Wrap your own name in [Tuhin Bagi]{.me} to bold it.
-- Links: replace the # in [PDF](#), [DOI](#), [Code](#). Put PDFs in files/papers/.
+- Links: add [PDF](files/papers/NAME.pdf) or [Code](URL) under an entry. Put PDFs in files/papers/.
 - Delete any link you don't have.
 -->
 
 ## Journal Articles
 
-1. [Tuhin Bagi]{.me}, Coauthor A, Syal S. (2026). "PLACEHOLDER Paper Title." *Journal Name*, vol(issue), pages.
-   [PDF](#) · [DOI](#) · [Code](#)
-
-2. Coauthor A, [Tuhin Bagi]{.me}, Syal S. (2025). "PLACEHOLDER Paper Title." *Journal Name*.
-   [PDF](#) · [DOI](#)
+1. [Tuhin A. Bagi]{.me}, Eleanor M. Hennessy, Sita M. Syal. (2026). "High Resolution Fleet Turnover Model to Assess California's Electric Vehicle Transition." *iScience*.
+   [Code](https://zenodo.org/records/24144616)
 
 ## Conference Papers
 
-1. [Tuhin Bagi]{.me}, Syal S. (2026). "PLACEHOLDER Paper Title." *Proceedings of ASME IDETC/CIE 2026*.
-   [PDF](#) · [DOI](#)
-
-## Under Review & Working Papers
-
-1. [Tuhin Bagi]{.me}, et al. "PLACEHOLDER Title." *Under review at Journal Name*.
-2. [Tuhin Bagi]{.me}, et al. "PLACEHOLDER Title." *Working paper*.
+1. [Tuhin A. Bagi]{.me}, Sita M. Syal. (2026). "Lithium Mine Siting as a Sociotechnical Design Problem: A Proof-of-Concept Model for Nevada." *ASME IDETC/CIE 2026*, Houston, TX.
