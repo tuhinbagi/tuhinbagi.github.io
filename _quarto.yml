@@ -28,13 +28,13 @@ website:
         text: Contact
     right:
       - icon: envelope
-        href: "mailto:UNIQNAME@umich.edu"                         # PLACEHOLDER
+        href: "mailto:tbagi@umich.edu"
         aria-label: Email
       - icon: mortarboard
         href: "https://scholar.google.com/citations?user=XXXX"    # PLACEHOLDER
         aria-label: Google Scholar
       - icon: linkedin
-        href: "https://www.linkedin.com/in/XXXX"                  # PLACEHOLDER
+        href: "https://www.linkedin.com/in/tuhinbagi/"
         aria-label: LinkedIn
       - icon: github
         href: "https://github.com/tuhinbagi"

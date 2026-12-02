@@ -18,20 +18,20 @@ about:
       href: "https://scholar.google.com/citations?user=XXXX"
     - icon: linkedin
       text: LinkedIn
-      href: "https://www.linkedin.com/in/XXXX"
+      href: "https://www.linkedin.com/in/tuhinbagi/"
     - icon: github
       text: GitHub
       href: "https://github.com/tuhinbagi"
     - icon: envelope
       text: Email
-      href: "mailto:UNIQNAME@umich.edu"
+      href: "mailto:tbagi@umich.edu"
 ---
 
 ::: {.lead-text}
 I build sociotechnical systems models of **critical mineral supply chains** and the **electric vehicle transition**. My work combines geospatial machine learning, systems modeling, and equity analysis to understand where the minerals for the energy transition will come from, who bears the costs, and how fast the transition can happen.
 :::
 
-I am advised by [Prof. Sita Syal](https://LINK-TO-ADVISOR) at [EMberLab](https://LINK-TO-LAB). Outside the lab, I'm an Investment Associate and incoming Technical Lead at [Michigan Climate Ventures](https://LINK-TO-MCV) and a member of the [RFF Critical Minerals Lab](https://LINK-TO-RFF) cohort.
+I am advised by [Prof. Sita Syal](https://me.engin.umich.edu/people/faculty/sita-syal/) at [EMBERLab](https://www.emberlab.engin.umich.edu/). Outside the lab, I'm an Investment Associate and incoming Technical Lead at [Michigan Climate Ventures](https://www.michiganclimateventure.com/) and a member of the [RFF Critical Minerals Lab](https://www.rff.org/topics/transportation/critical-minerals/critical-minerals-research-lab/) cohort.
 
 <!-- Uncomment when you are on the market:
 ::: {.job-market}
