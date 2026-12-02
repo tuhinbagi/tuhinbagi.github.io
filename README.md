@@ -32,7 +32,6 @@ Quarto site, auto-deployed to GitHub Pages by GitHub Actions on every push to `m
 | `assets/engagement/highlight2.png` | RFF / policy image | ~800×450 px |
 | `assets/engagement/highlight3.png` | Photo from your talk | ~800×450 px |
 | `files/cv.pdf` | Academic CV | — |
-| `files/resume.pdf` | 1-page industry résumé | — |
 | `files/papers/*.pdf` *(optional)* | Paper PDFs you're allowed to post | — |
 
 ## 3. Text to edit (search for `PLACEHOLDER`, `XXXX`, `tuhinbagi`, `UNIQNAME`, `Bagi`)

@@ -10,9 +10,6 @@ about:
     - icon: file-earmark-person
       text: CV
       href: files/cv.pdf
-    - icon: briefcase
-      text: Résumé
-      href: files/resume.pdf
     - icon: mortarboard
       text: Scholar
       href: "https://scholar.google.com/citations?user=XXXX"
@@ -35,7 +32,7 @@ I am advised by [Prof. Sita Syal](https://me.engin.umich.edu/people/faculty/sita
 
 <!-- Uncomment when you are on the market:
 ::: {.job-market}
-**I am on the academic and industry job market for 2027.** [CV](files/cv.pdf) · [Résumé](files/resume.pdf)
+**I am on the academic and industry job market for 2027.** [CV](files/cv.pdf)
 :::
 -->
 

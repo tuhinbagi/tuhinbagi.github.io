@@ -1,10 +1,9 @@
 ---
-title: "CV & Résumé"
+title: "CV"
 ---
 
 ::: {.btn-row}
-[Download Academic CV (PDF)](files/cv.pdf){.btn .btn-primary}
-[Download Industry Résumé (PDF)](files/resume.pdf){.btn .btn-outline-primary}
+[Download CV (PDF)](files/cv.pdf){.btn .btn-primary}
 :::
 
 *Last updated: November 2026* <!-- PLACEHOLDER: update when you replace the PDFs -->
