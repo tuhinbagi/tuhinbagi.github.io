@@ -19,7 +19,7 @@ Domestic graphite mining is central to U.S. battery supply chain goals, but resh
 ::: {}
 Where will the next lithium mines be built, and what lands and communities will they overlap? I develop geospatial ML models (Random Forest, logistic regression) trained on USGS Earth MRI, MRDS, 3DEP elevation, BLM land status, PAD-US protected areas, and NLCD land cover. Starting from a Nevada proof-of-concept, the model is expanding to California and other western states. This work is part of a Sloan Foundation-funded project on spatial modeling of mine siting and sociotechnical systems design.
 
-**Related work:** [Paper title (ASME IDETC, 2026)](#) · [Code](#) <!-- PLACEHOLDER -->
+**Related work:** "Lithium Mine Siting as a Sociotechnical Design Problem: A Proof-of-Concept Model for Nevada" (*ASME IDETC/CIE*, 2026)
 :::
 
 ## High Resolution Fleet Turnover Model
