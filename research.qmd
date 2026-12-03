@@ -4,7 +4,7 @@ title: "Research"
 
 My research asks how the materials behind the energy transition are sourced, processed, and deployed, and who is affected along the way. I treat mineral supply chains and mine siting as **sociotechnical design problems**, not purely resource problems, linking geology, infrastructure, policy, and communities in spatially explicit and systems-level models.
 
-## Mine Expansion Pathways of Reshoring Critical Mineral Supply Chains
+## Mine Expansion Pathways for Reshoring Critical Mineral Supply Chains
 
 ![](assets/research/theme1.png){.lightbox .wide-fig fig-alt="Research framework linking EV fleet turnover, battery chemistry, and mine suitability and timing models to U.S. mine expansion pathways, informed by automakers, Argonne National Laboratory, Talon Metals, and communities around mines"}
 
@@ -14,7 +14,7 @@ Domestic graphite mining is central to U.S. battery supply chain goals, but resh
 **Related work:** In progress <!-- PLACEHOLDER: add paper links when available -->
 :::
 
-## Geospatial Machine Learning for Mine Siting
+## Lithium Mine Siting as a Sociotechnical Design Problem
 
 ![](assets/research/theme2.jpg){.lightbox .wide-fig fig-alt="Mine siting model workflow: USGS and other spatial datasets become features on a 288,000-cell grid of Nevada; a logistic regression model with undersampling, L2 regularization and leave-one-out cross-validation produces a mine suitability map and feature importance; high-probability cells are contextualized by distance to the nearest Native American reservation using Bureau of Indian Affairs data"}
 
