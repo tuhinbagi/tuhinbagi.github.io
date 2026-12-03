@@ -10,15 +10,26 @@ title: "Impact & Engagement"
 - [Conference]{.pill .conference} "Critical Mineral Mine Expansion Pathways in the United States." Critical Minerals and Metals Conference, George Washington University, Washington, DC. Mar 2026.
 - [Conference]{.pill .conference} "High-Resolution Fleet Turnover Model to Assess California's Electric Vehicle Transition." International Symposium on Sustainable Systems and Technology (ISSST), Minneapolis, MN. Jul 2025.
 
-## Teaching & Mentoring
+## Teaching
 
-*PLACEHOLDER: one-line teaching philosophy (e.g., "I teach engineering as decision-making under real-world constraints.").*
+<!-- Replace the images in assets/teaching/ (soc210.png, me489.png). Any 3:2 photo works. -->
 
-**Teaching**
+::: {.theme}
+![](assets/teaching/soc210.png){fig-alt="SOC 210 teaching image"}
 
-- Graduate Student Instructor, **ME XXX: Course Name**, University of Michigan (Term YEAR)
-- Guest Lecture, "PLACEHOLDER Topic," **Course**, (Term YEAR)
+::: {}
+#### SOC 210: Introduction to Statistics and Data Analysis for Social Science
 
-**Mentoring**
+August 2022 – May 2023
+:::
+:::
 
-- PLACEHOLDER Student Name (Undergraduate, YEAR–YEAR): project → outcome (e.g., now at X / co-authored paper)
+::: {.theme}
+![](assets/teaching/me489.png){fig-alt="ME 489 teaching image"}
+
+::: {}
+#### ME 489: Sustainable Engineering and Design
+
+August 2026 – December 2026
+:::
+:::
