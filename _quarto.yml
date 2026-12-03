@@ -6,6 +6,7 @@ project:
     - assets/
 
 website:
+  search: false
   title: "Tuhin Bagi"
   site-url: "https://tuhinbagi.github.io"
   description: "PhD Candidate, Mechanical Engineering, University of Michigan. Critical minerals, supply chains, and the EV transition."

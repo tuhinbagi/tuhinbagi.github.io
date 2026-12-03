@@ -24,11 +24,11 @@ about:
       href: "mailto:tbagi@umich.edu"
 ---
 
-::: {.lead-text}
-I build sociotechnical systems models of **critical mineral supply chains** and the **electric vehicle transition**. My work combines geospatial machine learning, systems modeling, and equity analysis to understand where the minerals for the energy transition will come from, who bears the costs, and how fast the transition can happen.
-:::
+I am a PhD candidate in Mechanical Engineering at the University of Michigan, working in [EMBERLab](https://www.emberlab.engin.umich.edu/). My research uses sociotechnical energy systems modeling to analyze the EV supply chain end to end, from mining critical minerals to how people adopt EVs. I incorporate the perspectives of the stakeholders who shape these systems, from EV automakers and mining developers to local communities. My work is funded by the Alfred P. Sloan Foundation.
 
-I am advised by [Prof. Sita Syal](https://me.engin.umich.edu/people/faculty/sita-syal/) at [EMBERLab](https://www.emberlab.engin.umich.edu/). Outside the lab, I'm an Investment Associate and incoming Technical Lead at [Michigan Climate Ventures](https://www.michiganclimateventure.com/) and a member of the [RFF Critical Minerals Lab](https://www.rff.org/topics/transportation/critical-minerals/critical-minerals-research-lab/) cohort.
+Outside the lab, I am a member of the [RFF Critical Minerals Lab](https://www.rff.org/topics/transportation/critical-minerals/critical-minerals-research-lab/) 2026–2027 cohort and a Technical Advisor at [Michigan Climate Ventures](https://www.michiganclimateventure.com/).
+
+I'm always happy to connect about critical minerals, the energy transition, or climate tech.
 
 <!-- Uncomment when you are on the market:
 ::: {.job-market}
