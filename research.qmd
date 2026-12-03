@@ -2,7 +2,7 @@
 title: "Research"
 ---
 
-My research asks how the materials behind the energy transition are sourced, processed, and deployed, and who is affected along the way. I treat mineral supply chains and mine siting as **sociotechnical design problems**, not purely resource problems, linking geology, infrastructure, policy, and communities in spatially explicit and systems-level models.
+My research designs quantitative **sociotechnical energy systems models**: models that account for social considerations alongside technical factors in the modeling of the energy transition. My dissertation research projects apply this approach across the electric vehicle supply chain, spanning geospatial and temporal modeling of critical mineral mine development, EV battery chemistry modeling, and EV adoption modeling, at each stage incorporating the perspectives of the stakeholders involved: the local communities affected by new mining projects, the households getting access to new EVs, and the automakers and mining developers working to reshore critical mineral supply chains for EV batteries. My work aims to support a more just reshoring of critical mineral mining and transition to electric vehicles.
 
 ## Mine Expansion Pathways for Reshoring Critical Mineral Supply Chains
 
