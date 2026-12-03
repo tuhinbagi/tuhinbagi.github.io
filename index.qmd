@@ -1,6 +1,6 @@
 ---
 title: "Tuhin Bagi"
-subtitle: "PhD Candidate · Mechanical Engineering · University of Michigan"
+subtitle: "PhD Candidate<br>Mechanical Engineering<br>University of Michigan"
 image: assets/img/headshot.jpg
 about:
   template: trestles
@@ -35,9 +35,3 @@ I am advised by [Prof. Sita Syal](https://me.engin.umich.edu/people/faculty/sita
 **I am on the academic and industry job market for 2027.** [CV](files/cv.pdf)
 :::
 -->
-
-### News
-
-- **Nov 2026**: PLACEHOLDER news item (e.g., paper accepted / talk given).
-- **Oct 2026**: PLACEHOLDER news item.
-- **Aug 2026**: PLACEHOLDER news item.

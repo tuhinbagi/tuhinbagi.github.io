@@ -15,7 +15,10 @@ body { line-height: 1.65; }
 h1, h2, h3 { font-weight: 700; color: $primary; }
 h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $secondary; }
 
-.lead-text { font-size: 1.15rem; }
+/* Home page: one body size for the whole bio; subtitle and link buttons on a fixed scale */
+.lead-text { font-size: 1rem; }
+.about-entity .subtitle { font-size: 1.15rem !important; }
+.about-entity .about-link, .about-entity .about-link-text { font-size: .9rem !important; }
 
 .job-market {
   background: #FFF6D6; border-left: 4px solid $secondary;
@@ -74,7 +77,6 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
   body { font-size: 1rem; }
   h1.title { font-size: 1.8rem; }
   h2 { font-size: 1.4rem; margin-top: 1.8rem; }
-  .lead-text { font-size: 1.05rem; }
 
   /* Home: breathing room under navbar, smaller photo, links as a compact wrapped row */
   .about-entity { padding-top: 1.25rem; }
