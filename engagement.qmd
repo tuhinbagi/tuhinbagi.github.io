@@ -2,50 +2,6 @@
 title: "Impact & Engagement"
 ---
 
-My work connects research to decisions in industry, policy, and the classroom.
-
-<!-- HIGHLIGHT CARDS: keep 3. Swap images in assets/engagement/. -->
-
-::: {.card-grid}
-
-::: {.hl-card}
-![](assets/engagement/highlight1.png){fig-alt="Michigan Climate Ventures"}
-
-::: {.body}
-[Industry & Venture]{.tag}
-
-#### Michigan Climate Ventures
-
-PLACEHOLDER: one outcome-first sentence (e.g., led technical diligence on N climate-tech deals; built LCA models used in investment decisions).
-:::
-:::
-
-::: {.hl-card}
-![](assets/engagement/highlight2.png){fig-alt="RFF Critical Minerals Lab"}
-
-::: {.body}
-[Policy]{.tag}
-
-#### RFF Critical Minerals Lab
-
-Community & Stakeholder Perspectives subgroup, studying the EU Critical Raw Materials Act through Strategic Project sites inside and outside the EU.
-:::
-:::
-
-::: {.hl-card}
-![](assets/engagement/highlight3.png){fig-alt="Invited talk"}
-
-::: {.body}
-[Talk]{.tag}
-
-#### PLACEHOLDER: Your Strongest Talk
-
-PLACEHOLDER: venue, audience, and why it mattered.
-:::
-:::
-
-:::
-
 ## Talks & Presentations
 
 <!-- Tags: invited | conference | poster | industry -->
