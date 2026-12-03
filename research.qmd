@@ -10,8 +10,6 @@ My research asks how the materials behind the energy transition are sourced, pro
 
 ::: {}
 Domestic graphite mining is central to U.S. battery supply chain goals, but reshoring is as much a social challenge as a technical one. This dissertation work frames graphite reshoring as a **necessary-conditions problem**, combining System Dynamics, Exploratory Modeling and Analysis (EMA Workbench), Necessary Condition Analysis, and fsQCA. Its central argument is that accounting for communities is a necessary condition for successful reshoring.
-
-**Related work:** In progress <!-- PLACEHOLDER: add paper links when available -->
 :::
 
 ## Lithium Mine Siting as a Sociotechnical Design Problem
