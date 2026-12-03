@@ -32,7 +32,7 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
   background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.05);
   transition: transform .15s ease, box-shadow .15s ease;
 }
-.hl-card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.08); }
+@media (hover: hover) { .hl-card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.08); } }
 .hl-card img { width: 100%; height: 150px; object-fit: cover; display: block; margin: 0; }
 .hl-card .body { padding: .9rem 1rem 1.1rem; }
 .hl-card .tag {
@@ -65,3 +65,34 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
 
 /* Bold your name in publications */
 .me { font-weight: 700; }
+
+/* ---------- Phone layout ---------- */
+.cv-embed { width: 100%; height: 900px; border: 1px solid #e3e6ea; border-radius: 8px; }
+.cv-mobile-note { display: none; }
+
+@media (max-width: 768px) {
+  body { font-size: 1rem; }
+  h1.title { font-size: 1.8rem; }
+  h2 { font-size: 1.4rem; margin-top: 1.8rem; }
+  .lead-text { font-size: 1.05rem; }
+
+  /* Home: breathing room under navbar, smaller photo, links as a compact wrapped row */
+  .about-entity { padding-top: 1.25rem; }
+  .about-entity .about-image { width: 11em !important; height: 11em !important; }
+  .about-entity .about-links {
+    flex-direction: row !important; flex-wrap: wrap; justify-content: center; gap: .5rem;
+  }
+  .about-entity .about-link {
+    width: auto !important; flex: 0 0 auto; margin: 0 !important; padding: .4rem .75rem !important;
+  }
+
+  /* Research: tighter image/text spacing when stacked */
+  .theme { gap: .75rem; margin: 1rem 0 2rem; }
+  .theme p:has(> img), .theme figure { margin-bottom: 0; }
+
+  /* CV: phone browsers don't show PDFs inside a page, so show the button only */
+  .cv-embed { display: none; }
+  .cv-mobile-note { display: block; }
+
+  .btn-row a.btn { display: block; width: 100%; margin: .4rem 0; }
+}

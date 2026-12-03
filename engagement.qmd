@@ -46,25 +46,13 @@ PLACEHOLDER: venue, audience, and why it mattered.
 
 :::
 
-## Policy
-
-- **Resources for the Future (RFF) Critical Minerals Lab**, Cohort Member (2026–present). Community & Stakeholder Perspectives subgroup; group project analyzing the EU Critical Raw Materials Act from a communities lens, grounded in specific Strategic Project sites.
-- PLACEHOLDER: policy brief / stakeholder workshop / agency comment.
-
-## Industry & Venture
-
-- **Michigan Climate Ventures**: Technical Lead (incoming); Investment Associate.
-  PLACEHOLDER: 1–2 outcome-first bullets (deals diligenced, LCAs built, sectors covered).
-- **PLACEHOLDER Company**, Internship Title (Summer YEAR). PLACEHOLDER outcome.
-
 ## Talks & Presentations
 
 <!-- Tags: invited | conference | poster | industry -->
 
-- [Invited]{.pill .invited} "PLACEHOLDER Talk Title." Host / Venue, City. Month YEAR.
-- [Conference]{.pill .conference} "PLACEHOLDER Talk Title." ASME IDETC/CIE, City. Aug 2026.
-- [Poster]{.pill .poster} "PLACEHOLDER Poster Title." Venue. Month YEAR.
-- [Industry]{.pill .industry} "PLACEHOLDER Talk Title." Organization. Month YEAR.
+- [Conference]{.pill .conference} "Lithium Mine Siting as a Sociotechnical Design Problem." ASME IDETC/CIE 2026, Houston, TX. Aug 2026.
+- [Conference]{.pill .conference} "Critical Mineral Mine Expansion Pathways in the United States." Critical Minerals and Metals Conference, George Washington University, Washington, DC. Mar 2026.
+- [Conference]{.pill .conference} "High-Resolution Fleet Turnover Model to Assess California's Electric Vehicle Transition." International Symposium on Sustainable Systems and Technology (ISSST), Minneapolis, MN. Jul 2025.
 
 ## Teaching & Mentoring
 

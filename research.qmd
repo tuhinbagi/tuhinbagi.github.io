@@ -28,19 +28,14 @@ Where will the next lithium mines be built, and what lands and communities will 
 :::
 :::
 
-## EV Fleet Turnover & Adoption Equity
+## High Resolution Fleet Turnover Model
 
 ::: {.theme}
-![](assets/research/theme3.png){fig-alt="California EV fleet turnover map"}
+![](assets/research/theme3.png){.lightbox fig-alt="High Resolution Fleet Turnover Model: ZIP-code-level California fleet stock model with sales and retirements from 2020 to 2050 and a 2035 ICE ban, and equity results showing EV fleet share by race, ethnicity, and income"}
 
 ::: {}
 How fast will electric vehicles replace the existing fleet, and who gets them first? I built a high-resolution **fleet turnover model** across California ZIP codes, combining S-curve EV sales modeling with demographic equity analysis across income levels. Developed with Eleanor Hennessy (ASU) and Sita Syal.
 
-**Related work:** [Paper title (*iScience*, under revision)](#) · [Code](#) <!-- PLACEHOLDER -->
+**Related work:** "High Resolution Fleet Turnover Model to Assess California's Electric Vehicle Transition" (*iScience*, 2026) · [Code](https://zenodo.org/records/24144616)
 :::
 :::
-
-## Funding & Support
-
-- Alfred P. Sloan Foundation (project on mine siting and sociotechnical systems design)
-- Rackham Graduate Student Research Grant, University of Michigan <!-- PLACEHOLDER: add year -->

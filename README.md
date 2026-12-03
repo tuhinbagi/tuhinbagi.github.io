@@ -44,7 +44,6 @@ Quarto site, auto-deployed to GitHub Pages by GitHub Actions on every push to `m
 | `publications.qmd` | Your papers (bold your name with `[Name]{.me}`) |
 | `engagement.qmd` | 3 highlight cards, Policy, Industry, Talks, Teaching & Mentoring |
 | `cv.qmd` | "Last updated" date |
-| `contact.qmd` | Email, office address, profile links |
 
 Tip: in VS Code, **Ctrl/Cmd + Shift + F → `PLACEHOLDER`** finds everything.
 

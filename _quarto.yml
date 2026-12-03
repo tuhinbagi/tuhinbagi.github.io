@@ -24,8 +24,6 @@ website:
         text: Impact & Engagement
       - href: cv.qmd
         text: CV
-      - href: contact.qmd
-        text: Contact
     right:
       - icon: envelope
         href: "mailto:tbagi@umich.edu"
