@@ -6,14 +6,12 @@ My research asks how the materials behind the energy transition are sourced, pro
 
 ## Reshoring Critical Mineral Supply Chains
 
-::: {.theme}
-![](assets/research/theme1.png){.lightbox fig-alt="Research framework linking EV fleet turnover, battery chemistry, and mine suitability and timing models to U.S. mine expansion pathways, informed by automakers, Argonne National Laboratory, Talon Metals, and communities around mines"}
+![](assets/research/theme1.png){.lightbox .wide-fig fig-alt="Research framework linking EV fleet turnover, battery chemistry, and mine suitability and timing models to U.S. mine expansion pathways, informed by automakers, Argonne National Laboratory, Talon Metals, and communities around mines"}
 
 ::: {}
 Domestic graphite mining is central to U.S. battery supply chain goals, but reshoring is as much a social challenge as a technical one. This dissertation work frames graphite reshoring as a **necessary-conditions problem**, combining System Dynamics, Exploratory Modeling and Analysis (EMA Workbench), Necessary Condition Analysis, and fsQCA. Its central argument is that accounting for communities is a necessary condition for successful reshoring.
 
 **Related work:** In progress <!-- PLACEHOLDER: add paper links when available -->
-:::
 :::
 
 ## Geospatial Machine Learning for Mine Siting
