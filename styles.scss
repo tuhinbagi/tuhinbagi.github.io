@@ -122,3 +122,9 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
 .theme h4 { color: $primary; font-weight: 600; font-size: 1.15rem; margin-top: 0; }
 .teaching-entry, main h4 { color: $primary; font-weight: 600; font-size: 1.15rem; margin-bottom: .25rem; }
 main h4 a { color: inherit !important; font-weight: 600 !important; text-decoration: none; } main h4 a:hover { text-decoration: underline; }
+
+/* Phone menu: social icons in one row */
+@media (max-width: 991.98px) {
+  .navbar-collapse .navbar-nav.ms-auto { flex-direction: row !important; flex-wrap: wrap; gap: 1.25rem; padding-top: .5rem; }
+  .navbar-collapse .navbar-nav.ms-auto .nav-item { width: auto; }
+}
