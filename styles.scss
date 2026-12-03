@@ -128,3 +128,4 @@ main h4 a { color: inherit !important; font-weight: 600 !important; text-decorat
   .navbar-collapse .navbar-nav.ms-auto { flex-direction: row !important; flex-wrap: wrap; gap: 1.25rem; padding-top: .5rem; }
   .navbar-collapse .navbar-nav.ms-auto .nav-item { width: auto; }
 }
+.wide-fig, p:has(> a > img.wide-fig) img { width: 100%; border-radius: 8px; border: 1px solid #e3e6ea; margin: .5rem 0 1rem; }
