@@ -3,7 +3,7 @@ title: "Tuhin Bagi"
 subtitle: "PhD Candidate<br>Mechanical Engineering<br>University of Michigan"
 image: assets/img/headshot.jpg
 about:
-  template: trestles
+  template: jolla
   image-shape: round
   image-width: 14em
   links:
