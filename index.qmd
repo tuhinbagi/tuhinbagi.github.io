@@ -24,7 +24,7 @@ about:
       href: "mailto:tbagi@umich.edu"
 ---
 
-I am a PhD candidate in Mechanical Engineering at the University of Michigan, working in [EMBERLab](https://www.emberlab.engin.umich.edu/). My research uses sociotechnical energy systems modeling to analyze the EV supply chain end to end, from mining critical minerals to how people adopt EVs. I incorporate the perspectives of the stakeholders who shape these systems, from EV automakers and mining developers to local communities. My work is funded by the Alfred P. Sloan Foundation.
+I am a PhD candidate in Mechanical Engineering at the University of Michigan, working in [EMBERLab](https://www.emberlab.engin.umich.edu/). My research designs **sociotechnical energy systems models** to analyze the transition to electric vehicles (EVs) end to end, from mining critical minerals (lithium, nickel, cobalt) to the turnover of the vehicle fleet from gas to EVs. I incorporate the perspectives of the stakeholders who shape these systems, from EV automakers and mining developers to local communities. My work is funded by the Alfred P. Sloan Foundation.
 
 Outside the lab, I am a member of the [RFF Critical Minerals Lab](https://www.rff.org/topics/transportation/critical-minerals/critical-minerals-research-lab/) 2026–2027 cohort and a Technical Advisor at [Michigan Climate Ventures](https://www.michiganclimateventure.com/).
 
