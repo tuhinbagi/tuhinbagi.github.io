@@ -40,7 +40,7 @@ website:
         aria-label: GitHub
   page-footer:
     left: "© 2026 Tuhin Bagi"
-    right: "Built with [Quarto](https://quarto.org) · Last updated: November 2026"
+    right: "Built with [Quarto](https://quarto.org) · Last updated: December 2026"
 
 format:
   html:
