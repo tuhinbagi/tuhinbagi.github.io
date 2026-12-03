@@ -133,3 +133,4 @@ main h4 a { color: inherit !important; font-weight: 600 !important; text-decorat
 /* Google Scholar not live yet: show the button/icon but make it non-clickable.
    To activate, replace "#scholar-coming-soon" with the real URL in _quarto.yml, index.qmd, publications.qmd. */
 a[href$="#scholar-coming-soon"] { pointer-events: none; cursor: default; opacity: .45; }
+img.square-fig, p:has(> a > img.square-fig) img { display: block; width: 100%; max-width: 460px; margin: .5rem auto 1rem; border-radius: 8px; border: 1px solid #e3e6ea; }
