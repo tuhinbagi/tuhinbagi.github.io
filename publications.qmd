@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-<a class="profile-btn" href="https://scholar.google.com/citations?user=XXXX"><i class="bi bi-mortarboard"></i> Scholar</a>
+<a class="profile-btn" href="#scholar-coming-soon" aria-disabled="true" tabindex="-1"><!-- PLACEHOLDER: replace href with your Google Scholar URL --><i class="bi bi-mortarboard"></i> Scholar</a>
 
 <!--
 HOW TO EDIT

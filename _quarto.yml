@@ -30,7 +30,7 @@ website:
         href: "mailto:tbagi@umich.edu"
         aria-label: Email
       - icon: mortarboard
-        href: "https://scholar.google.com/citations?user=XXXX"    # PLACEHOLDER
+        href: "#scholar-coming-soon"    # PLACEHOLDER: replace with your Google Scholar URL
         aria-label: Google Scholar
       - icon: linkedin
         href: "https://www.linkedin.com/in/tuhinbagi/"

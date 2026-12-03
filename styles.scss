@@ -129,3 +129,7 @@ main h4 a { color: inherit !important; font-weight: 600 !important; text-decorat
   .navbar-collapse .navbar-nav.ms-auto .nav-item { width: auto; }
 }
 .wide-fig, p:has(> a > img.wide-fig) img { width: 100%; border-radius: 8px; border: 1px solid #e3e6ea; margin: .5rem 0 1rem; }
+
+/* Google Scholar not live yet: show the button/icon but make it non-clickable.
+   To activate, replace "#scholar-coming-soon" with the real URL in _quarto.yml, index.qmd, publications.qmd. */
+a[href$="#scholar-coming-soon"] { pointer-events: none; cursor: default; opacity: .45; }

@@ -12,7 +12,7 @@ about:
       href: files/cv.pdf
     - icon: mortarboard
       text: Scholar
-      href: "https://scholar.google.com/citations?user=XXXX"
+      href: "#scholar-coming-soon"    # PLACEHOLDER: replace with your Google Scholar URL
     - icon: linkedin
       text: LinkedIn
       href: "https://www.linkedin.com/in/tuhinbagi/"
