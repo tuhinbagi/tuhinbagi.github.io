@@ -4,7 +4,7 @@ title: "Research"
 
 My research asks how the materials behind the energy transition are sourced, processed, and deployed, and who is affected along the way. I treat mineral supply chains and mine siting as **sociotechnical design problems**, not purely resource problems, linking geology, infrastructure, policy, and communities in spatially explicit and systems-level models.
 
-## Reshoring Critical Mineral Supply Chains
+## Mine Expansion Pathways of Reshoring Critical Mineral Supply Chains
 
 ![](assets/research/theme1.png){.lightbox .wide-fig fig-alt="Research framework linking EV fleet turnover, battery chemistry, and mine suitability and timing models to U.S. mine expansion pathways, informed by automakers, Argonne National Laboratory, Talon Metals, and communities around mines"}
 
