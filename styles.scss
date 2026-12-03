@@ -121,3 +121,4 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
 .profile-btn:hover { color: $primary !important; border-color: $primary; }
 .theme h4 { color: $primary; font-weight: 600; font-size: 1.15rem; margin-top: 0; }
 .teaching-entry, main h4 { color: $primary; font-weight: 600; font-size: 1.15rem; margin-bottom: .25rem; }
+main h4 a { color: inherit !important; font-weight: 600 !important; text-decoration: none; } main h4 a:hover { text-decoration: underline; }
