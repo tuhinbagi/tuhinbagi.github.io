@@ -12,24 +12,10 @@ title: "Impact & Engagement"
 
 ## Teaching
 
-<!-- Replace the images in assets/teaching/ (soc210.png, me489.png). Any 3:2 photo works. -->
-
-::: {.theme}
-![](assets/teaching/soc210.png){fig-alt="SOC 210 teaching image"}
-
-::: {}
 #### SOC 210: Introduction to Statistics and Data Analysis for Social Science
 
 August 2022 – May 2023
-:::
-:::
 
-::: {.theme}
-![](assets/teaching/me489.png){fig-alt="ME 489 teaching image"}
-
-::: {}
 #### ME 489: Sustainable Engineering and Design
 
 August 2026 – December 2026
-:::
-:::
