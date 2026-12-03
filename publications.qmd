@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-[Google Scholar](https://scholar.google.com/citations?user=XXXX){.btn .btn-outline-primary .btn-sm}
+<a class="profile-btn" href="https://scholar.google.com/citations?user=XXXX"><i class="bi bi-mortarboard"></i> Scholar</a>
 
 <!--
 HOW TO EDIT
