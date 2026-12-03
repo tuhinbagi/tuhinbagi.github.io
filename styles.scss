@@ -18,18 +18,14 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
 /* Home page: one body size for the whole bio; subtitle and link buttons on a fixed scale */
 .lead-text { font-size: 1rem; }
 .about-entity .subtitle { font-size: 1.15rem !important; }
-.about-entity .about-link, .about-entity .about-link-text,
-.quarto-about-jolla .about-link, .quarto-about-jolla .about-link-text { font-size: .9rem !important; }
+.about-entity .about-link, .about-entity .about-link-text { font-size: .9rem !important; }
 
-/* Home: centered single column — photo, name, subtitle, links, then bio */
-.quarto-about-jolla { display: flex; flex-direction: column; align-items: center; text-align: center; }
-.quarto-about-jolla > .about-image { order: 1; margin-top: 1rem; }
-.quarto-about-jolla > header { order: 2; width: 100%; }
-.quarto-about-jolla .subtitle { text-align: center !important; font-size: 1.15rem !important; }
-.quarto-about-jolla > .about-links { order: 3; margin: .5rem 0 1.5rem !important; display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; justify-content: center; gap: .5rem; }
-.quarto-about-jolla > .about-links .about-link { width: auto !important; flex: 0 0 auto !important; margin: 0 !important; }
-.quarto-about-jolla > .about-sep { display: none; }
-.quarto-about-jolla > main { order: 4; max-width: 42em; text-align: center; }
+/* Home (desktop): photo column and bio vertically centered with each other, and the pair centered in the window */
+@media (min-width: 992px) {
+  .quarto-about-trestles { align-items: center !important; min-height: calc(100vh - 64px - 140px); }
+  .quarto-about-trestles .about-entity { justify-content: center; }
+  .quarto-about-trestles .about-contents { align-self: center; }
+}
 
 .job-market {
   background: #FFF6D6; border-left: 4px solid $secondary;
@@ -91,8 +87,7 @@ h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 2px solid $second
 
   /* Home: breathing room under navbar, smaller photo, links as a compact wrapped row */
   .about-entity { padding-top: 1.25rem; }
-  .about-entity .about-image, .quarto-about-jolla .about-image { width: 11em !important; height: 11em !important; }
-  .quarto-about-jolla > .about-links .about-link { padding: .4rem .75rem !important; }
+  .about-entity .about-image { width: 11em !important; height: 11em !important; }
   .about-entity .about-links {
     flex-direction: row !important; flex-wrap: wrap; justify-content: center; gap: .5rem;
   }
